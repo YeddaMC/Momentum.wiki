@@ -81,3 +81,11 @@ plt.xlabel("Data")
 plt.ylabel("Retorno Cumulativo")
 plt.grid()
 plt.show()
+
+
+
+O que mais você pode testar?
+📌 Alterar os tickers das ações para testar outros ativos.
+📌 Mudar os períodos da SMA (ex: SMA 20, SMA 50).
+📌 Testar outras abordagens de Breakout (ex: 5 dias, 10 dias).
+📌 Adicionar outros indicadores (ex: RSI, MACD, Bollinger Bands).
